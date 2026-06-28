@@ -51,3 +51,7 @@ pub mod sigabi;
 
 /// V2 scheme format
 pub mod schemev2;
+
+#[cfg(target_arch = "wasm32")]
+#[path = "arch/wasm32.rs"]
+mod arch;
