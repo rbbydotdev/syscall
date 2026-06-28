@@ -1,0 +1,21 @@
+src/arch/wasm32.rs
+  s_72133a35427727::t_8d17ef4a2ba889 1-177
+src/lib.rs
+  s_72133a35427727::t_71846ff401ee12 54-57
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.3",
+  "base_commit_sha": "546c4d75d57f552fe66d160a99c1926e133f6e11",
+  "prompts": {},
+  "sessions": {
+    "s_72133a35427727": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f34bcd47-21c3-4601-a2d7-4c91fb50415a",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "robby <robby.polana+github@gmail.com>"
+    }
+  }
+}
